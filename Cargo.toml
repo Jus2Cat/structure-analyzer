@@ -1,0 +1,10 @@
+[package]
+name = "structure-analyzer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+globset = "0.4"
+ignore = "0.4"
+rustc-hash = "2.1.2"
+strsim = "0.11"

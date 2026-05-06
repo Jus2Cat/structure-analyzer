@@ -1,0 +1,116 @@
+# structure-analyzer default gitignore-style noise filters.
+# This skill-level file is applied before project-local .ignore_conf files.
+#
+# The legacy structure-analyzer used case-insensitive glob matching on Windows.
+# This file uses gitignore-style syntax through the Rust `ignore` crate, so
+# case variants are listed where matching legacy behavior needs them.
+
+# System & IDE
+__pycache__
+.git
+.svn
+.hg
+.bzr
+.jj
+.sl
+.idea
+.vscode
+.vs
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & Temp
+*.log
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+tmp
+Tmp
+TMP
+temp
+Temp
+TEMP
+.tmp
+.cache
+
+# Build & Dist (General)
+dist
+Dist
+DIST
+build
+Build
+BUILD
+out
+Out
+OUT
+target
+Target
+TARGET
+bin
+Bin
+BIN
+obj
+Obj
+OBJ
+node_modules
+bower_components
+
+# Python
+venv
+env
+Env
+ENV
+.venv
+.env
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.tox
+.nox
+htmlcov
+*.egg-info
+*.pyc
+*.pyo
+
+# JS / frontend caches
+.next
+.nuxt
+.svelte-kit
+.vite
+.turbo
+.parcel-cache
+
+# Build caches
+cmake-build-debug
+cmake-build-release
+.gradle
+.mvn
+
+# Search / semantic index caches
+.ygrep_text_data
+.sgrep
+.semgrep
+.colgrep
+.fastembed_cache
+.demongrep.db
+.embeddings
+.embedding_cache
+.vector_cache
+
+# Coverage
+coverage
+Coverage
+COVERAGE
+.nyc_output
+
+# Unreal Engine
+Binaries
+Intermediate
+Saved
+DerivedDataCache
+*.sln
+*.opensdf
+*.sdf
+*.VC.db
+*.pdb

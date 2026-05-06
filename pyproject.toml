@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "structure-analyzer-skill"
+version = "0.1.0"
+description = "Console command for the structure-analyzer skill."
+requires-python = ">=3.9"
+
+[project.scripts]
+structure-analyzer = "structure_analyzer:main"
+
+[tool.setuptools]
+py-modules = ["structure_analyzer"]
+
+[tool.setuptools.package-dir]
+"" = "scripts"
